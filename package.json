@@ -1,0 +1,10 @@
+{
+  "name": "live-bounty-radar",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --use-system-ca server.mjs",
+    "scan": "node --use-system-ca scripts/snapshot.mjs"
+  }
+}
